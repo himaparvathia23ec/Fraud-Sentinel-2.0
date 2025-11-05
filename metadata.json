@@ -1,0 +1,5 @@
+{
+  "name": "Fraud Sentinel 2.0 — Detect Smarter. Prevent Faster.",
+  "description": "An AI-powered real-time fraud detection dashboard that predicts and prevents fraudulent transactions before they happen. It features live summary cards, a dynamic transaction history, and a transaction advisor panel for instant risk assessment.",
+  "requestFramePermissions": []
+}
